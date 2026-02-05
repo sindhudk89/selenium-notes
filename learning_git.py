@@ -1,4 +1,6 @@
-if 10%2==0:
+num = int (input('enter the value:'):
+
+if num%2==0:
     print("even")
 else:
     print("odd")

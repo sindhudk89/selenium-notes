@@ -1,5 +1,7 @@
-num = int (input('enter the value:'):
 
+class Number:
+    def num(self , num):
+        return num
 if num%2==0:
     print("even")
 else:
